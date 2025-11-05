@@ -146,6 +146,29 @@ a:focus {
     color: var(--muted);
 }
 
+.detail-list,
+.link-list {
+    margin: 1.25rem 0 0;
+    padding-left: 1.25rem;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.detail-list li + li,
+.link-list li + li {
+    margin-top: 0.35rem;
+}
+
+.link-list a {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.link-list a:hover,
+.link-list a:focus {
+    color: var(--accent);
+}
+
 .timeline {
     max-width: var(--max-width);
     margin: 0 auto;
@@ -231,6 +254,26 @@ a:focus {
 
 .newsletter {
     background: linear-gradient(120deg, rgba(44, 62, 80, 0.08), rgba(217, 100, 89, 0.08));
+}
+
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1.15rem;
+    border-radius: 999px;
+    background: rgba(44, 62, 80, 0.1);
+    color: var(--primary);
+    font-weight: 600;
+    letter-spacing: 0.05em;
 }
 
 .subscribe-form {

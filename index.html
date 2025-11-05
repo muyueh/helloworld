@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李慕約 | Official Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Nunito:wght@300;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <span class="label">作家 · 策展人 · 公民倡議者</span>
+            <h1>李慕約</h1>
+            <p>用故事記錄城市，用行動塑造未來。</p>
+            <a class="cta" href="#about">認識慕約</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section about">
+            <div class="section-header">
+                <h2>關於慕約</h2>
+                <p>李慕約以寫作、策展與社區工作連結人與土地，擅長把看似冷硬的議題化成動人的故事。</p>
+            </div>
+            <div class="about-grid">
+                <article class="card">
+                    <h3>寫作與出版</h3>
+                    <p>著有散文集《城市的告白》與報導文學《沿海的人們》，作品屢獲台灣文學金典獎肯定。</p>
+                </article>
+                <article class="card">
+                    <h3>展覽策劃</h3>
+                    <p>曾策劃「流動的邊界」系列展覽，以跨領域合作為城市創造新的文化想像。</p>
+                </article>
+                <article class="card">
+                    <h3>公民行動</h3>
+                    <p>發起「街角圖書室」行動，將廢棄空間轉化為開放的閱讀據點，推動社區共學。</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section highlights">
+            <div class="section-header">
+                <h2>年度重點</h2>
+                <p>探索李慕約在文化、社會與永續領域的最新專案。</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="year">2024</span>
+                    <div class="detail">
+                        <h3>「無盡海岸」共創計畫</h3>
+                        <p>與沿海社區合作，透過口述歷史與聲音採集建構海洋記憶資料庫。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2023</span>
+                    <div class="detail">
+                        <h3>永續閱讀節</h3>
+                        <p>結合市集、講座與手作工作坊，分享低碳生活的實踐方法，吸引超過五千名參與者。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2022</span>
+                    <div class="detail">
+                        <h3>「城市聲音」Podcast</h3>
+                        <p>以訪談方式呈現城市角落的故事，節目入圍金鐘獎最佳音訊節目。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section works" id="works">
+            <div class="section-header">
+                <h2>代表作品</h2>
+                <p>從文字到展覽，李慕約的作品跨越媒材，展現對生活細膩的觀察。</p>
+            </div>
+            <div class="gallery">
+                <figure class="gallery-item">
+                    <div class="placeholder">書籍封面</div>
+                    <figcaption>《城市的告白》散文集 — 透過微光捕捉城市記憶。</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="placeholder">展覽海報</div>
+                    <figcaption>「流動的邊界」策展 — 從土地、影像與聲音重新認識遷徙。</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="placeholder">Podcast</div>
+                    <figcaption>「城市聲音」Podcast — 聆聽街區故事與社群倡議。</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section newsletter" id="connect">
+            <div class="section-header">
+                <h2>保持聯絡</h2>
+                <p>訂閱電子報，收到新書、活動與講座的第一手資訊。</p>
+            </div>
+            <form class="subscribe-form">
+                <label for="email" class="sr-only">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                <button type="submit">立即訂閱</button>
+            </form>
+            <ul class="social-links">
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="mailto:hello@limuyue.com">Email</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> 李慕約. 保留所有權利。</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const form = document.querySelector('.subscribe-form');
+        form.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const email = event.target.email.value.trim();
+            if (!email) {
+                alert('請輸入有效的 Email。');
+                return;
+            }
+            alert(`謝謝訂閱！我們將把最新消息寄到 ${email}`);
+            event.target.reset();
+        });
+    </script>
+</body>
+</html>
